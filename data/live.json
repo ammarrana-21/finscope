@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30",
-  "lastUpdatedISO": "2026-11-30T19:47:40.370Z",
+  "lastUpdated": "2026-12-02",
+  "lastUpdatedISO": "2026-12-02T03:44:10.404Z",
   "successRate": "15/15",
   "coverageGeography": "United States (oil price is global Brent benchmark)",
   "dataProviders": [
@@ -8,12 +8,12 @@
     "BLS (Dept of Labor)",
     "EIA (Dept of Energy)"
   ],
-  "recession_probability": 0.4,
-  "fed_rate": 3.88,
+  "recession_probability": 1.18,
+  "fed_rate": 3.89,
   "unemployment": 4.1,
   "credit_card_apr": 21.19,
   "consumer_sentiment": 48,
-  "treasury_yield_10y": 4.85,
+  "treasury_yield_10y": 4.93,
   "jobless_claims_weekly": 189000,
   "mortgage_rate_30y": 7.21,
   "m2_money_supply_yoy": 5.89,
@@ -22,7 +22,7 @@
   "cpi_shelter_yoy": 3.22,
   "cpi_energy_yoy": 20.45,
   "oil_price_brent": 91.8,
-  "gas_price_us": 3.79,
+  "gas_price_us": 3.65,
   "tariff_household_annual": 2769,
   "sources": {
     "recession_probability": "FRED: RECPROUSM156N — NY Fed probit model",

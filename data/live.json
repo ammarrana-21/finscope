@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08",
-  "lastUpdatedISO": "2026-12-08T19:10:07.185Z",
+  "lastUpdated": "2026-12-09",
+  "lastUpdatedISO": "2026-12-09T21:52:15.971Z",
   "successRate": "15/15",
   "coverageGeography": "United States (oil price is global Brent benchmark)",
   "dataProviders": [
@@ -21,7 +21,7 @@
   "cpi_food_yoy": 1.81,
   "cpi_shelter_yoy": 3.22,
   "cpi_energy_yoy": 20.45,
-  "oil_price_brent": 98.28,
+  "oil_price_brent": 101.36,
   "gas_price_us": 3.61,
   "tariff_household_annual": 2769,
   "sources": {

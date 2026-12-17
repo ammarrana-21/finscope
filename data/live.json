@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16",
-  "lastUpdatedISO": "2026-12-16T17:39:20.535Z",
+  "lastUpdated": "2026-12-17",
+  "lastUpdatedISO": "2026-12-17T13:52:20.350Z",
   "successRate": "15/15",
   "coverageGeography": "United States (oil price is global Brent benchmark)",
   "dataProviders": [
@@ -13,15 +13,15 @@
   "unemployment": 4,
   "credit_card_apr": 21.19,
   "consumer_sentiment": 48,
-  "treasury_yield_10y": 4.86,
-  "jobless_claims_weekly": 193000,
+  "treasury_yield_10y": 4.84,
+  "jobless_claims_weekly": 181000,
   "mortgage_rate_30y": 7.23,
   "m2_money_supply_yoy": 5.89,
   "cpi_annual": 3.68,
   "cpi_food_yoy": 3.06,
   "cpi_shelter_yoy": 3.67,
   "cpi_energy_yoy": 13.92,
-  "oil_price_brent": 101.36,
+  "oil_price_brent": 83.33,
   "gas_price_us": 3.53,
   "tariff_household_annual": 2691,
   "sources": {

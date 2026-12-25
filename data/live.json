@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24",
-  "lastUpdatedISO": "2026-12-24T14:29:18.228Z",
+  "lastUpdated": "2026-12-25",
+  "lastUpdatedISO": "2026-12-25T14:22:28.540Z",
   "successRate": "15/15",
   "coverageGeography": "United States (oil price is global Brent benchmark)",
   "dataProviders": [
@@ -15,7 +15,7 @@
   "consumer_sentiment": 51.5,
   "treasury_yield_10y": 5.02,
   "jobless_claims_weekly": 181000,
-  "mortgage_rate_30y": 7.15,
+  "mortgage_rate_30y": 7.21,
   "m2_money_supply_yoy": 6.16,
   "cpi_annual": 3.68,
   "cpi_food_yoy": 3.06,
